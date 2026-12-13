@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.harborrank/harborrank",
+  "title": "HarborRank",
+  "description": "SEO for AI agents: keywords, SERPs, rank checks, Maps grids, audits, weekly and client reports",
+  "websiteUrl": "https://harborrank.com/features/mcp?utm_source=mcp-registry&utm_medium=directory",
+  "repository": {
+    "url": "https://github.com/harborrank/harborrank-skills",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.harborrank.com/mcp"
+    }
+  ]
+}
